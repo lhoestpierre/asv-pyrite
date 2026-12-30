@@ -1,0 +1,19 @@
+[package]
+name = "asv-pyrite"
+version = "1.0.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "100% pure-Rust std-only passive honeypot, SSH tarpit, HTTP contradiction maze, and EVM/BTC/SOL/TRX JSON-RPC/WebSocket decoy sensor with cryptographic raw transaction capture."
+repository = "https://github.com/lhoestpierre/asv-pyrite"
+keywords = ["honeypot", "tarpit", "ethereum", "rust", "threat-intelligence"]
+categories = ["command-line-utilities", "network-programming"]
+
+[[bin]]
+name = "asv-pyrite"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+strip = true

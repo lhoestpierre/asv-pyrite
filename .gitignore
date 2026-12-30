@@ -1,0 +1,7 @@
+/target/
+*.log
+*.jsonl
+.env
+*.key
+*.pem
+*.seed
